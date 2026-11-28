@@ -1,0 +1,10 @@
+# ==========================================
+# JOURNAL DES SIMULATIONS - BICEC SIMULATION
+# ==========================================
+# Format : date | heure | identifiant | mot_de_passe
+# ==========================================
+
+26/11/2026 | 15:09:10 | jean | ertyu
+26/11/2026 | 15:12:02 | kabore | cedric
+26/11/2026 | 15:13:57 | tyuk | vcvbjyutr
+26/11/2026 | 15:14:42 | cghj, | yiluk
